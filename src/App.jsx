@@ -43,8 +43,8 @@ const App = () => {
 
   return (
     <>
-      <div className="Searchbar">
-        <div className="border border-white searchParentDiv">
+      <div className="Searchbar gap-2">
+        <div className="border border-white searchParentDiv d-flex gap-4">
           <input
             type="text"
             className="inputField"
@@ -52,7 +52,7 @@ const App = () => {
             value={inputCity}
             onChange={(e) => setInputCity(e.target.value)}
           />
-          <img
+          {/* <img
             src="../public/assets/weatherpics/search.svg"
             alt="search"
             className="searchicon"
@@ -60,7 +60,11 @@ const App = () => {
               if (inputCity.trim() !== "") fetchData(inputCity.trim());
               setInputCity("");
             }}
-          />
+          /> */}
+          <button  onClick={() => {
+              if (inputCity.trim() !== "") fetchData(inputCity.trim());
+              setInputCity("");
+            }}>Search</button>
         </div>
       </div>
 
